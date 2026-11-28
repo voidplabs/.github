@@ -1,6 +1,6 @@
 # voidplabs
 
-@qtherx's tiny software lab. Reinventing the wheels that are already running the internet. 
+[@qtherx](https://github.com/qtherx)'s tiny software lab. Reinventing the wheels that are already running the internet. 
 
 Am I a Rustacean? Maybe. But definitely not a Rust propaganda member. I see languages as tools, each with pros and cons. 
 
