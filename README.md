@@ -1,17 +1,13 @@
 # voidplabs
 
-Open Source software built to last.
+[@qtherx](https://github.com/qtherx)'s tiny software lab. Reinventing the wheels that are already running the internet. 
 
-We build in Rust — close to the metal, without shortcuts.
+Am I a Rustacean? Maybe. But definitely not a Rust propaganda member. I see languages as tools, each with pros and cons. 
 
-## Projects
+I'm not against AI. But I'm against brainrot it causes. So, I use AI while building the projects, to understand a spec or to do some research, but not for vibe coding. 
 
-| Project | Description | Status |
-|--------|-------------|--------|
-| [velasus](https://github.com/voidplabs/velasus) | Modular reverse proxy in Rust | Active |
+Great ideas I'm thinking about to build:
 
-## Principles
-
-- Understand before you build
-- Ship when it works, not when it's ready to show
-- No dependencies you can't explain
+1. **shazamus** - audio fingerprinting application like Shazam. Rust + GPUI.
+2. **vtrnt** - torrent client. Rust + GPUI.
+3. **quticha** - container runtime like Docker. Rust.
