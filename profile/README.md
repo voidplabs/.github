@@ -8,6 +8,7 @@ I'm not against AI. But I'm against brainrot it causes. So, I use AI while build
 
 Great ideas I'm thinking about to build:
 
-1. **shazamus** - audio fingerprinting application like Shazam. Rust + GPUI.
-2. **vtrnt** - torrent client. Rust + GPUI.
-3. **quticha** - container runtime like Docker. Rust.
+1. **tish** - fast and simple shell. Rust.
+2. **shazamus** - audio fingerprinting application like Shazam. Rust.
+3. **vtrnt** - torrent client. Rust.
+4. **quticha** - container runtime like Docker. Rust.
