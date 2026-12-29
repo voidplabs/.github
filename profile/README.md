@@ -11,7 +11,8 @@ Great ideas I'm thinking about to build:
 1. **tish** - fast and simple shell. Rust.
 2. **shazamus** - audio fingerprinting application like Shazam. Rust.
 3. **vtrnt** - torrent client. Rust.
-4. **quticha** - container runtime like Docker. Rust.
-5. **fatihOS** - a modern, opinionated OS. Rust.
+4. **rangor** - real-time image editor. Rust + wasm.
+5. **quticha** - container runtime like Docker. Rust.
+6. **fatihOS** - a modern, opinionated OS. Rust.
 
 Open to contributions. I'm not building the projects all by myself, so feel free to reach me to contribute.
